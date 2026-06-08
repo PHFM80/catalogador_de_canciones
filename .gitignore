@@ -1,0 +1,55 @@
+# Entorno virtual
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribución / empaquetado
+build/
+dist/
+*.egg-info/
+
+# Archivos de logs
+*.log
+
+# Pytest
+.pytest_cache/
+
+# Coverage
+.coverage
+htmlcov/
+
+# VS Code
+.vscode/
+
+# JetBrains
+.idea/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Archivos temporales
+*.tmp
+*.temp
+
+# Variables de entorno
+.env
+.env.*
+
+# Base de datos SQLite
+*.sqlite
+*.sqlite3
+*.db
+
+# Exportaciones generadas
+data/exports/*
+
+# Logs generados
+data/logs/*
+
+# Streamlit
+.streamlit/secrets.toml
